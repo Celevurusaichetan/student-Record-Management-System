@@ -1,0 +1,18 @@
+Project: Library Management System
+
+This project manages books using Java OOP concepts.
+
+Classes:
+- Book
+- Member
+- Library
+- Main
+
+Features:
+- Issue and return books
+- Display books
+
+Concepts used:
+- Encapsulation
+- Polymorphism
+- Abstraction
